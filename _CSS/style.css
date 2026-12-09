@@ -64,6 +64,39 @@ body{
 }
 /* Daqui para baixo será da Tela 2 */
 
+ form{
+    text-align: center;
+    width: 500px;
+    background-color:#101B2E;
+    border: none;
+    margin: 0 auto;
+    box-shadow: 2px 2px solid black;
+}
+label{
+    color: #FFFFFF;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+hr{
+    background-color: #101B2E;
+    height: 3px;
+}
+.titulo{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+textarea{
+    width: 400px;
+    border-radius: 3px;
+}
+input{
+    width: 400px;
+    border-radius: 3px;
+}
+select{
+    width: 400px;
+}
+
 
 
 
